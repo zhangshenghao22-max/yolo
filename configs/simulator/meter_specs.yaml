@@ -1,0 +1,39 @@
+meters:
+  voltage:
+    id: voltage
+    title: Voltage Meter
+    unit: V
+    min_value: 0.0
+    max_value: 450.0
+    slider_resolution: 1.0
+    pointer_angle_min_deg: 145.0
+    pointer_angle_max_deg: 35.0
+    pivot_xy: [480, 802]
+    pointer_length_px: 405
+    instrument_canvas_size: [960, 960]
+    scene_canvas_size: [1200, 1600]
+    scene_meter_origin_xy: [120, 118]
+    asset_paths:
+      face: assets/meters/voltage/face.png
+      cover: assets/meters/voltage/cover.png
+      scene: assets/meters/voltage/scene.png
+      pointer: assets/meters/voltage/pointer.png
+  current:
+    id: current
+    title: Current Meter
+    unit: A
+    min_value: 0.0
+    max_value: 1.0
+    slider_resolution: 0.01
+    pointer_angle_min_deg: 145.0
+    pointer_angle_max_deg: 35.0
+    pivot_xy: [480, 802]
+    pointer_length_px: 405
+    instrument_canvas_size: [960, 960]
+    scene_canvas_size: [1200, 1600]
+    scene_meter_origin_xy: [120, 118]
+    asset_paths:
+      face: assets/meters/current/face.png
+      cover: assets/meters/current/cover.png
+      scene: assets/meters/current/scene.png
+      pointer: assets/meters/current/pointer.png

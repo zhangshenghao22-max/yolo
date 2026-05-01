@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local-only data, models, outputs, and logs
+local/
+runs/
+data/
+dist/
+weights/
+captures/
+
+# Model/export artifacts
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.torchscript
+*.zip
+
+# Large media/data files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.cache
+
+# Keep curated assets tracked despite global image ignores
+!assets/**/
+!assets/**/*.png
+!tupian/**/
+!tupian/**/*.jpg
+
+# Logs and temporary scripts
+*.log
+run_labelme_debug_*.ps1
+run_train_*.ps1

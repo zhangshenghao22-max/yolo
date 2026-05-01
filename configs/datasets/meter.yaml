@@ -1,0 +1,9 @@
+﻿path: D:/project/yolo
+train: local/datasets/data/images/train
+val: local/datasets/data/images/val
+test: local/datasets/data/images/test
+names:
+  0: yakuang
+  1: liukuang
+  2: dianya
+  3: dianliu

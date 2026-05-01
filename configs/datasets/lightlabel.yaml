@@ -1,0 +1,9 @@
+﻿path: D:/project/yolo
+train: local/datasets/data/images/train
+val: local/datasets/data/images/val
+test: local/datasets/data/images/test
+names:
+  0: green_off
+  1: green_on
+  2: red_off
+  3: red_on

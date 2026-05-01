@@ -1,0 +1,7 @@
+# Run `python calibrate.py --image <clean_meter_image>` to overwrite this template.
+min_value: 0.0
+max_value: 450.0
+center: [0.0, 0.0]
+zero_angle: 0.0
+full_angle: 0.0
+canonical_size: 512
